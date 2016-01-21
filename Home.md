@@ -5,5 +5,5 @@ In this wiki, you will learn how to submit your PhoneGap app to the app stores f
 
 ## Outline
 
-1. [Developer Accounts]
+1. [Developer Accounts](developer accounts)
 1. 
