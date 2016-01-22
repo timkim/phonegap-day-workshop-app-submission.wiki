@@ -6,4 +6,5 @@ In this wiki, you will learn how to submit your PhoneGap app to the app stores f
 ## Outline
 
 1. [Developer Accounts](developer accounts)
-1. 
+1. [Packaging Your App](packaging)
+1. [Submitting Your App](submission)
