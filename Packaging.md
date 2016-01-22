@@ -44,22 +44,22 @@ Here's a snippet from the PhoneGap Developer App's config.xml:
 ## iOS
 Packaging for iOS is by far the most complicated and error prone process. The most common errors are provisioning and certificate errors when you try to build your app. If you find yourself running into these errors, you are in good company! Luckily, these errors are actually not too hard to solve once you get a hang of the process.
 
-## Set up your certificates and provisioning profile
+### Set up your certificates and provisioning profile
 
-## Build your iOS app with the PhoneGap CLI
+### Build your iOS app with the PhoneGap CLI
 
-## Build your iOS app with XCode
+### Build your iOS app with XCode
 
-## Troubleshoot iOS
+### Troubleshoot iOS
 
 ## Android
 
-## Sign your Android App
+### Sign your Android App
 
-## Build your Android App with the PhoneGap CLI
+### Build your Android App with the PhoneGap CLI
 
 ## Windows
 
-## Build your Windows App with the PhoneGap CLI
+### Build your Windows App with the PhoneGap CLI
 
-## Build your Windows App with Visual Studio
+### Build your Windows App with Visual Studio
