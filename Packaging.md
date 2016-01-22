@@ -5,15 +5,15 @@ In order to submit your app, you will need to package your app in a very specifi
 Packaging for:
 
 1. [Setting up your config.xml](#understanding-configxml)
-1. [iOS]()
-  1. [Setting up your certificates and provisioning profile]()
+1. [iOS](#ios)
+  1. [Setting up your certificates and provisioning profile](#setting-up-your-certificates-and-provisioning-profile)
   1. [Using the PhoneGap CLI to package your app]()
   1. [Using XCode to package your app]()
   1. [Troubleshooting]()
-1. [Android]()
+1. [Android](#android)
   1. [Signing your app]()
   1. [Using the PhoneGap CLI to package your app]()
-1. [Windows]()
+1. [Windows](#windows)
   1. [Using the PhoneGap CLI to package your app]()
   1. [Using Visual Studio to package your app]()
 
@@ -40,3 +40,26 @@ Here's a snippet from the PhoneGap Developer App's config.xml:
 `<widget description>`: 
 
 `<author>`:
+
+## iOS
+Packaging for iOS is by far the most complicated and error prone process. The most common errors are provisioning and certificate errors when you try to build your app. If you find yourself running into these errors, you are in good company! Luckily, these errors are actually not too hard to solve once you get a hang of the process.
+
+## Set up your certificates and provisioning profile
+
+## Build your iOS app with the PhoneGap CLI
+
+## Build your iOS app with XCode
+
+## Troubleshoot iOS
+
+## Android
+
+## Sign your Android App
+
+## Build your Android App with the PhoneGap CLI
+
+## Windows
+
+## Build your Windows App with the PhoneGap CLI
+
+## Build your Windows App with Visual Studio
