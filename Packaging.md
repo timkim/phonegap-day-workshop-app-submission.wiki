@@ -7,15 +7,15 @@ Packaging for:
 1. [Setting up your config.xml](#understanding-configxml)
 1. [iOS](#ios)
   1. [Setting up your certificates and provisioning profile](#setting-up-your-certificates-and-provisioning-profile)
-  1. [Using the PhoneGap CLI to package your app]()
-  1. [Using XCode to package your app]()
-  1. [Troubleshooting]()
+  1. [Using the PhoneGap CLI to package your app](#build-your-ios-app-with-the-phonegap-cli)
+  1. [Using XCode to package your app](#build-your-ios-app-with-xcode)
+  1. [Troubleshooting](#troubleshoot-ios)
 1. [Android](#android)
-  1. [Signing your app]()
-  1. [Using the PhoneGap CLI to package your app]()
+  1. [Signing your app](#sign-your-android-app)
+  1. [Using the PhoneGap CLI to package your app](#build-your-android-app-with-the-phonegap-cli)
 1. [Windows](#windows)
-  1. [Using the PhoneGap CLI to package your app]()
-  1. [Using Visual Studio to package your app]()
+  1. [Using the PhoneGap CLI to package your app](#build-your-windows-app-with-the-phonegap-cli)
+  1. [Using Visual Studio to package your app](#build-your-windows-app-with-visual-studio)
 
 ## Understanding config.xml
 Your config.xml is a key file for submitting your app. When your app enters the build phase of your project, the PhoneGap CLI will use this file to populate the packaged app's configuration. Therefore, it's really important that some values in this file don't change in order for your app to be accepted by the app store. 
