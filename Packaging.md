@@ -45,6 +45,41 @@ Here's a snippet from the PhoneGap Developer App's config.xml:
 Packaging for iOS is by far the most complicated and error prone process. The most common errors are provisioning and certificate errors when you try to build your app. If you find yourself running into these errors, you are in good company! Luckily, these errors are actually not too hard to solve once you get a hang of the process.
 
 ### Set up your certificates and provisioning profile
+Main doc: https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/MaintainingCertificates/MaintainingCertificates.html
+
+To set up your certificate, it is a two step process where you create a signing identity through xCode and then setting up the certificate on Member Center (developer.apple.com). 
+
+- developer identity (any one can create)
+- distribution identity (only team agent can do this)
+- 
+
+Main doc for provisioning: https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/MaintainingProfiles/MaintainingProfiles.html
+
+- Add your devices to the Member Center:
+In Certificates, Identifiers & Profiles, select Devices.
+Under Devices, select All.
+Click the Add button (+) in the upper-right corner.
+Select Register Device.
+Enter a device name and the device ID (UDID).
+
+- To set up your provisioning profile:
+In Certificates, Identifiers & Profiles, select All under Provisioning Profiles.
+Click the Add button (+) in the upper-right corner.
+Under Development, select the type of provisioning profile you want to create and click Continue.
+For iOS and watchOS apps, select iOS App Development.
+For tvOS apps, select tvOS App Development.
+For Mac apps, select Mac App Development.
+../Art/13_ios_createdevelopmentprofile_1_2x.png
+Select the App ID you want to use for development, and click Continue.
+Select one or more development certificates, and click Continue.
+Select one or more devices, and click Continue.
+Enter a profile name, and click Generate.
+Click Done.
+
+
+
+
+
 
 ### Build your iOS app with the PhoneGap CLI
 
