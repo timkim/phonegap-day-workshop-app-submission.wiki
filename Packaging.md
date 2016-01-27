@@ -138,6 +138,7 @@ Here's what it should look like:
 To actually fill out those X'd out values, you need to use Xcode to find what the provisioning profile's name as they exist on your system. 
 
 To find the provisioning profile's name on your system:
+
 1. In the Xcode Preferences window, click Accounts.
 1. Select your team and navigate to the provisioning profile that allows you to distribute to the store
 1. Right click on it and select 'Show in Finder'
