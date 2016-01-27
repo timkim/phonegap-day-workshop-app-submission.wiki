@@ -55,17 +55,20 @@ From the [Apple documentation](https://developer.apple.com/library/ios/documenta
 
 ![Create an app id](https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/ios_create_id.png)
 
-1. To create an explicit App ID, select Explicit App ID and enter the app’s bundle ID in the Bundle ID field.
+1. Set the explicit App ID to the `widget id` value from your config.xml.
 
-![Create an app id](https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/ios_explicit_app_id.png)
+![Set an explicit app id](https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/ios_explicit_app_id.png)
 
+1. Next you can select the various App Services that you think your app will need.
+
+![Select app services](https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/ios_app_services.png)
 
 ### Setup your certificates and provisioning profile
 To setup your certificates, you should know that there are two types: development and distribution. The differences as explained by the [Apple documentation](https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/MaintainingCertificates/MaintainingCertificates.html):
 
-"A development certificate identifies you, as a team member, in a development provisioning profile that allows apps signed by you to launch on devices. 
+"A **development certificate** identifies you, as a team member, in a development provisioning profile that allows apps signed by you to launch on devices. 
 
-A distribution certificate identifies your team or organization in a distribution provisioning profile and allows you to submit your app to the store. Only a team agent or an admin can create a distribution certificate."
+A **distribution certificate** identifies your team or organization in a distribution provisioning profile and allows you to submit your app to the store. Only a team agent or an admin can create a distribution certificate."
 
 To set up your certificate, you will create a signing identity through Xcode and then make sure it shows up in the Member Center and in your Keychain Access. For app submission, you must create a **distribution certificate** and sign the app with it. To note, to create a distribution certificate, you must be a team agent in the Member Center. 
 
