@@ -35,11 +35,11 @@ Here's a snippet from the PhoneGap Developer App's config.xml:
 
 `<widget version>`: controls the version number of your app. Ideally you should be increasing this value based on the semantic versioning paradigm, but as long as you upload in increasing version numbers the app stores won't reject your submission. 
 
-`<widget name>`: 
+`<name>`: The name of the app. 
 
-`<widget description>`: 
+`<widget description>`: The description of the app. 
 
-`<author>`:
+`<author>`: Authors of the app. 
 
 ## iOS
 Packaging for iOS is by far the most complicated and error prone process. The most common errors are provisioning and certificate errors occur when you try to build your app. If you find yourself running into these errors, you are in good company! Luckily, these errors are actually not too hard to solve once you get a hang of the process. To note, you must have a mac and XCode to package for iOS. 
