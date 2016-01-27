@@ -54,7 +54,13 @@ A distribution certificate identifies your team or organization in a distributio
 
 [Source](https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/MaintainingCertificates/MaintainingCertificates.html)
 
-To set up your certificate, it is a two step process where you create a signing identity through xCode and then setting up the certificate on Member Center (developer.apple.com). 
+To set up your certificate, it is a two step process where you create a signing identity through Xcode and then setting up the certificate on Member Center (developer.apple.com). For app submission, you must create a **distribution certificate** and sign the app with it. To note, to create a distribution certificate, you must be a team agent in the Member Ceter. 
+
+To create a signing identity:
+1. In the Xcode Preferences window, click Accounts.
+1. Select the team you want to use, and click View Details.
+https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/ios_create_certificate.png
+![](https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/ios_create_certificate.png)
 
 - developer identity (any one can create - needed )
 - distribution identity (only team agent can do this)
