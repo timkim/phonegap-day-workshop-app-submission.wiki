@@ -146,7 +146,17 @@ To find the provisioning profile's name on your system:
 1. Take note of what the name of this file is and copy the file name to the json file. 
 ![Provisioning profile file name](https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/ios_provisioning_profile_on_system.png)
 
-### Build your iOS app with XCode
+After running the command successfully, your ipa file should be built in the `yourProjectFolder/platforms/ios/build/device/YourAppName.ipa'.
+
+### Build your iOS app with Xcode
+To build your app with Xcode:
+
+1. Make sure to update the ios platform folder by running the command: `phonegap build ios --device --release`
+1. Open the `platforms/ios/YourApp.xcodeproj` Xcode project. 
+1. Navigate to the `Build Settings` tab of your project
+1. Make sure to set the proper Code Signing properties
+![Code signing](https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/ios_code_signing.png)
+1. Product > Archive
 
 ### Troubleshoot iOS
 
