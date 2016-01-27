@@ -68,7 +68,7 @@ Next, you should make sure the certificates are valid in the Member Center and i
 
 ![Keychain access](https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/ios_verify_keychain_expand.png)
 
-**Important debugging tip:** If your certificate is getting rejected when you are building your app, check your Keychain access and make sure you can expand the triangle on your certificate. Also make sure it has the green checkmark. If there isn't a green checkmark or if you aren't able to expand the triangle, your certificates are invalid and will need to be re-installed! You can do this by re-downloading the certificate from the Member Center and double clicking the .p12 file. Further certificate troubleshooting can be found [here](https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/Troubleshooting/Troubleshooting.html).
+**Important debugging tip:** If your certificate is getting rejected when you are building your app, check your Keychain access and make sure you can expand the triangle on your certificate. Also make sure it has the green checkmark. If there isn't a green checkmark or if you aren't able to expand the triangle, your certificates are invalid and will need to be re-installed! You can do this by re-downloading the certificate from the Member Center and double clicking the .p12 file. [Further certificate troubleshooting can be found here](https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/Troubleshooting/Troubleshooting.html).
 
 
 Main doc for provisioning: https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/MaintainingProfiles/MaintainingProfiles.html
