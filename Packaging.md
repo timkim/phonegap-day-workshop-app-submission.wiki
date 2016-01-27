@@ -191,7 +191,7 @@ $ jarsigner -verbose -sigalg SHA1withRSA -digestalg SHA1 -keystore myapp.keystor
 ```
 
 ### Build your Android App with the PhoneGap CLI
-Building your Android App is the easiest out of the three platforms. Simply run: 
+Building your Android App is one of the easier tasks. Simply run: 
 ```
 phonegap build android --verbose --release --buildConfig=./path/to/my/build-config.json
 ```
@@ -201,14 +201,14 @@ Using the `--buildConfig` flag, you can setup a json file to automatically sign 
 {
      "android": {
          "debug": {
-             "keystore": "my-app.keystore",
+             "keystore": "path/to/my-app.keystore",
              "storePassword": "secretPassword!",
              "alias": "myAlias",
              "password" : "secretPassword!",
              "keystoreType": ""
          },
          "release": {
-             "keystore": "my-app.keystore",
+             "keystore": "path/to/my-app.keystore",
              "storePassword": "secretPassword!",
              "alias": "myAlias",
              "password" : "secretPassword!",
@@ -221,5 +221,19 @@ Using the `--buildConfig` flag, you can setup a json file to automatically sign 
 ## Windows
 
 ### Build your Windows App with the PhoneGap CLI
+To build your Windows App, run:
+```
+phonegap build wp8 --release --verbose
+```
+If the command runs successfully, your compiled app should be located in `yourProjectFolder/platforms/wp8/Bin/Release/CordovaAppProj_Release_AnyCPU.xap`.
 
 ### Build your Windows App with Visual Studio
+
+1. Make sure your platform files are up to date:
+```
+phonegap build wp8
+```
+1. Then navigate to `yourProject/platforms/wp8/YourProject.sln`. 
+1. Set the target to be `Device` and `Release` and then click the green arrow.
+![WP Set Target](https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/wp_set_target.png)
+
