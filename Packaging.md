@@ -91,6 +91,23 @@ Next, you should make sure the certificates are valid in the Member Center and i
 
 **Important debugging tip:** If your certificate is getting rejected when you are building your app, check your Keychain access and make sure you can expand the triangle on your certificate. Also make sure it has the green checkmark. If there isn't a green checkmark or if you aren't able to expand the triangle, your certificates are invalid and will need to be re-installed! You can do this by re-downloading the certificate from the Member Center and double clicking the .p12 file. [Further certificate troubleshooting can be found here](https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/Troubleshooting/Troubleshooting.html).
 
+### Creating your store provisioning profile
+There are a few types of provisioning profiles: development, ad hoc and store. For app submission, you will need to use the store provisioning profile. However, an interesting fact is that you can upload your app to the store if you have a distribution certificate and don't enable any app services. In order to create a store provisioning profile, you have to a distribution certificate already. 
+
+To create a provisioning profile according to the [Apple docs](https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/MaintainingProfiles/MaintainingProfiles.html):
+
+1. In Certificates, Identifiers & Profiles, select Provisioning Profiles.
+1. Click the Add button (+) in the upper-right corner.
+1. Select the distribution method, and click Continue.
+1. For iOS and watchOS apps, select App Store.
+1. Choose the App ID you used for development (the App ID that matches your bundle ID) from the App ID pop-up menu, and click Continue.
+1. If you used a team provisioning profile during development and the menu contains only the Xcode Wildcard App ID, select it. 
+1. If the menu contains an Xcode-managed explicit App ID (it begins with “Xcode” and contains your bundle ID), select that App ID. If you created your own App ID, select that one.
+1. Select your distribution certificate, and click Continue. A store provisioning profile contains a single distribution certificate.
+1. Enter a profile name, and click Generate.
+1. Wait while Member Center generates the provisioning profile.
+1. At the bottom of the page, Click Done.
+
 
 Main doc for provisioning: https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/MaintainingProfiles/MaintainingProfiles.html
 
