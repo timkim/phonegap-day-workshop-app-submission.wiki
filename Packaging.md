@@ -53,11 +53,11 @@ From the [Apple documentation](https://developer.apple.com/library/ios/documenta
 1. Click the Add button (+) in the upper-right corner.
 1. Enter a name or description for the App ID in the Description field.
 
-!(Create an app id)[https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/ios_create_id.png]
+![Create an app id](https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/ios_create_id.png)
 
 1. To create an explicit App ID, select Explicit App ID and enter the app’s bundle ID in the Bundle ID field.
 
-!(Create an app id)https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/ios_explicit_app_id.png]
+![Create an app id](https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/ios_explicit_app_id.png)
 
 
 ### Setup your certificates and provisioning profile
