@@ -2,8 +2,6 @@
 In order to submit your app, you will need to package your app in a very specific way. There are a lot of pitfalls in this particular step, so it's helpful to have a release process that involves a checklist. 
 
 ## Table of Contents
-Packaging for:
-
 1. [Setting up your config.xml](#understanding-configxml)
 1. [iOS](#ios)
   1. [Setting up your certificates and provisioning profile](#setting-up-your-certificates-and-provisioning-profile)
