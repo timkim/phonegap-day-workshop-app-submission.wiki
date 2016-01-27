@@ -108,23 +108,14 @@ To create a provisioning profile according to the [Apple docs](https://developer
 1. Wait while Member Center generates the provisioning profile.
 1. At the bottom of the page, Click Done.
 
+Once you have the provisioning profile, you can either download it from the Member Center or use Xcode to manage it. Just make sure to double click the provisioning profile file if you download it manually. 
 
-Main doc for provisioning: https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/MaintainingProfiles/MaintainingProfiles.html
+To download it from Xcode:
 
-- Add your devices to the Member Center:
-In Certificates, Identifiers & Profiles, select Devices.
-Under Devices, select All.
-Click the Add button (+) in the upper-right corner.
-Select Register Device.
-Enter a device name and the device ID (UDID).
-
-- To set up your provisioning profile:
-- a few types:
-  - developer (can only distribute on your own devices, uses dev cert), ad hoc (allows people without xcode to install and submit to the store and requires distribution cert) and store (uses distribution cert)
-
-
-
-
+1. In the Xcode Preferences window, click Accounts.
+1. Select your team, and click View Details.
+![download provisioning profile](https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/ios_save_provisioning_profile.png)
+1. In the dialog that appears, click the "Download all” button in the lower-left corner under the Provisioning Profiles table. Xcode updates the list of profiles in the Provisioning Profiles table.
 
 
 ### Build your iOS app with the PhoneGap CLI
