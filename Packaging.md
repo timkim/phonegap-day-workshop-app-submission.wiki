@@ -191,6 +191,32 @@ $ jarsigner -verbose -sigalg SHA1withRSA -digestalg SHA1 -keystore myapp.keystor
 ```
 
 ### Build your Android App with the PhoneGap CLI
+Building your Android App is the easiest out of the three platforms. Simply run: 
+```
+phonegap build android --verbose --release --buildConfig=./path/to/my/build-config.json
+```
+
+Using the `--buildConfig` flag, you can setup a json file to automatically sign the Android app for you. Otherwise, you will have to manually run the signing command as described in the previous section. To setup the buildConfig json file, follow this example and fill in the appropriate values for you:
+```
+{
+     "android": {
+         "debug": {
+             "keystore": "my-app.keystore",
+             "storePassword": "secretPassword!",
+             "alias": "myAlias",
+             "password" : "secretPassword!",
+             "keystoreType": ""
+         },
+         "release": {
+             "keystore": "my-app.keystore",
+             "storePassword": "secretPassword!",
+             "alias": "myAlias",
+             "password" : "secretPassword!",
+             "keystoreType": ""
+         }
+     }
+ }
+```
 
 ## Windows
 
