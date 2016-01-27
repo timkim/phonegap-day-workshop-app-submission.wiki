@@ -87,7 +87,7 @@ Next, you should make sure the certificates are valid in the Member Center and i
 **Important debugging tip:** If your certificate is getting rejected when you are building your app, check your Keychain access and make sure you can expand the triangle on your certificate. Also make sure it has the green checkmark. If there isn't a green checkmark or if you aren't able to expand the triangle, your certificates are invalid and will need to be re-installed! You can do this by re-downloading the certificate from the Member Center and double clicking the .p12 file. [Further certificate troubleshooting can be found here](https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/Troubleshooting/Troubleshooting.html).
 
 ### Creating your store provisioning profile
-There are a few types of provisioning profiles: development, ad hoc and store. For app submission, you will need to use the store provisioning profile. However, an interesting fact is that you can upload your app to the store if you have a distribution certificate and don't enable any app services. In order to create a store provisioning profile, you have to a distribution certificate already. 
+There are a few types of provisioning profiles: development, ad hoc and store. For app submission, you will need to use the store provisioning profile. However, an interesting fact is that you can upload your app to the store if you have a distribution certificate and don't enable any app services. In order to create a store provisioning profile, you have to a distribution certificate already.
 
 To create a provisioning profile according to the [Apple docs](https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/MaintainingProfiles/MaintainingProfiles.html):
 
@@ -114,6 +114,36 @@ To download it from Xcode:
 
 
 ### Build your iOS app with the PhoneGap CLI
+This is the command you will use to build the signed app for store submission:
+`phonegap build ios --verbose --device --release --buildConfig=./path/to/my/build-config.json`
+
+You'll notice that we have the flags `--device`, `--release`, and `--buildConfig`. The flags `--device` and `--release` are fairly self explanatory. That is, we are building for a release that can be installed on device. However, the `--buildConfig` flag is fairly new and not widely in use (at this time of writing). Basically this file lets the PhoneGap CLI know how to sign your app based on a `development` or `release` mode. 
+
+Here's what it should look like:
+```
+{
+     "ios": {
+         "debug": {
+             "codeSignIdentitiy": "iPhone Developer",
+             "provisioningProfile": "xxxxx-xxxxx-xxxxx-xxxxx"
+         },
+         "release": {
+             "codeSignIdentitiy": "iPhone Distribution",
+             "provisioningProfile": "xxxxx-xxxxx-xxxxx-xxxxx"
+         }
+     }
+ }
+```
+
+To actually fill out those X'd out values, you need to use Xcode to find what the provisioning profile's name as they exist on your system. 
+
+To find the provisioning profile's name on your system:
+1. In the Xcode Preferences window, click Accounts.
+1. Select your team and navigate to the provisioning profile that allows you to distribute to the store
+1. Right click on it and select 'Show in Finder'
+![Provisioning profile show in finder](https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/ios_find_provisioning_profile.png)
+1. Take note of what the name of this file is and copy the file name to the json file. 
+![Provisioning profile file name](https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/ios_provisioning_profile_on_system.png)
 
 ### Build your iOS app with XCode
 
