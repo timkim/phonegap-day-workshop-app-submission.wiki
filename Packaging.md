@@ -1,5 +1,5 @@
 ## Intro
-In order to submit your app, you will need to package your app in a very specific way. Luckily, the PhoneGap/Cordova CLI contains many helpful commands to ease this process. However, there are still many common pitfalls to this step. 
+In order to submit your app, you will need to package your app in a very specific way. There are a lot of pitfalls in this particular step, so it's helpful to have a release process that involves a checklist. 
 
 ## Table of Contents
 Packaging for:
@@ -42,19 +42,20 @@ Here's a snippet from the PhoneGap Developer App's config.xml:
 `<author>`:
 
 ## iOS
-Packaging for iOS is by far the most complicated and error prone process. The most common errors are provisioning and certificate errors occur when you try to build your app. If you find yourself running into these errors, you are in good company! Luckily, these errors are actually not too hard to solve once you get a hang of the process.
+Packaging for iOS is by far the most complicated and error prone process. The most common errors are provisioning and certificate errors occur when you try to build your app. If you find yourself running into these errors, you are in good company! Luckily, these errors are actually not too hard to solve once you get a hang of the process. To note, you must have a mac and XCode to package for iOS. 
 
 ### Set up your certificates and provisioning profile
-There are a lot of ways to setup the certificates and provisioning profiles depending on your use case. However, certificate comes in two flavours: development and distribution. 
+There are a lot of ways to setup the certificates and provisioning profiles depending on your use case. However, certificates comes in two flavours: development and distribution. 
 
 The difference between a development certificate and distribution certificate:
 "A development certificate identifies you, as a team member, in a development provisioning profile that allows apps signed by you to launch on devices. 
 
 A distribution certificate identifies your team or organization in a distribution provisioning profile and allows you to submit your app to the store. Only a team agent or an admin can create a distribution certificate."
 
-Main doc: https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/MaintainingCertificates/MaintainingCertificates.html
+[Source](https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/MaintainingCertificates/MaintainingCertificates.html)
 
 To set up your certificate, it is a two step process where you create a signing identity through xCode and then setting up the certificate on Member Center (developer.apple.com). 
+
 - developer identity (any one can create - needed )
 - distribution identity (only team agent can do this)
 
