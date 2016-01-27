@@ -157,8 +157,6 @@ To build your app with Xcode:
 ![Code signing](https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/ios_code_signing.png)
 1. Product > Archive
 
-### Troubleshoot iOS
-
 ## Android
 
 ### Sign your Android App
@@ -189,6 +187,7 @@ And as an example:
 ```
 $ jarsigner -verbose -sigalg SHA1withRSA -digestalg SHA1 -keystore myapp.keystore Example-release-unsigned.apk xxxxxmyapp
 ```
+[Source](http://developer.android.com/tools/publishing/app-signing.html)
 
 ### Build your Android App with the PhoneGap CLI
 Building your Android App is one of the easier tasks. Simply run: 
@@ -236,4 +235,4 @@ phonegap build wp8
 1. Then navigate to `yourProject/platforms/wp8/YourProject.sln`. 
 1. Set the target to be `Device` and `Release` and then click the green arrow.
 ![WP Set Target](https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/wp_set_target.png)
-
+1. Your compiled app should be located in `yourProjectFolder/platforms/wp8/Bin/Release/CordovaAppProj_Release_AnyCPU.xap`.
