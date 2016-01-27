@@ -52,15 +52,10 @@ From the [Apple documentation](https://developer.apple.com/library/ios/documenta
 1. Under Identifiers, select App IDs.
 1. Click the Add button (+) in the upper-right corner.
 1. Enter a name or description for the App ID in the Description field.
-
 ![Create an app id](https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/ios_create_id.png)
-
 1. Set the explicit App ID to the `widget id` value from your config.xml.
-
 ![Set an explicit app id](https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/ios_explicit_app_id.png)
-
 1. Next you can select the various App Services that you think your app will need.
-
 ![Select app services](https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/ios_app_services.png)
 
 ### Setup your certificates and provisioning profile
@@ -76,11 +71,9 @@ To set up your certificate, you will create a signing identity through Xcode and
 From the [Apple documentation](https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/MaintainingCertificates/MaintainingCertificates.html):
 
 1. In the Xcode Preferences window, click Accounts.
-2. Select the team you want to use, and click View Details.
-
+1. Select the team you want to use, and click View Details.
 ![Create a certificate](https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/ios_create_certificate.png)
-
-3. In the dialog that appears, click the Create button in the row of the type of certificate you want to create.
+1. In the dialog that appears, click the Create button in the row of the type of certificate you want to create.
 ![Select certificate type](https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/ios_create_certificate_type.png)
 
 Next, you should make sure the certificates are valid in the Member Center and in your Keychain access. If all is successful, it should show up in both locations. 
