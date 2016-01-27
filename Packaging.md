@@ -4,6 +4,7 @@ In order to submit your app, you will need to package your app in a very specifi
 ## Table of Contents
 1. [Setting up your config.xml](#understanding-configxml)
 1. [iOS](#ios)
+  1. [Registering your App ID in Member Center]()
   1. [Setting up your certificates and provisioning profile](#setting-up-your-certificates-and-provisioning-profile)
   1. [Using the PhoneGap CLI to package your app](#build-your-ios-app-with-the-phonegap-cli)
   1. [Using XCode to package your app](#build-your-ios-app-with-xcode)
@@ -41,6 +42,23 @@ Here's a snippet from the PhoneGap Developer App's config.xml:
 
 ## iOS
 Packaging for iOS is by far the most complicated and error prone process. The most common errors are provisioning and certificate errors occur when you try to build your app. If you find yourself running into these errors, you are in good company! Luckily, these errors are actually not too hard to solve once you get a hang of the process. To note, you must have a mac and XCode to package for iOS. 
+
+### Registering your App ID in Member Center
+In order to submit your app to Apple App Store, you need to setup an App ID in the Member Center. This App ID should match the `widget id` value. You can also allow certain App Services to be turned on or off.
+
+From the [Apple documentation](https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/MaintainingProfiles/MaintainingProfiles.html):
+
+1. In Member Center, select Certificates, Identifiers & Profiles.
+1. Under Identifiers, select App IDs.
+1. Click the Add button (+) in the upper-right corner.
+1. Enter a name or description for the App ID in the Description field.
+
+!(Create an app id)[https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/ios_create_id.png]
+
+1. To create an explicit App ID, select Explicit App ID and enter the app’s bundle ID in the Bundle ID field.
+
+!(Create an app id)https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/ios_explicit_app_id.png]
+
 
 ### Setup your certificates and provisioning profile
 To setup your certificates, you should know that there are two types: development and distribution. The differences as explained by the [Apple documentation](https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/MaintainingCertificates/MaintainingCertificates.html):
