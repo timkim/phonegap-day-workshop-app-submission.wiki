@@ -162,6 +162,33 @@ To build your app with Xcode:
 ## Android
 
 ### Sign your Android App
+To submit your Android App to the store, your app requires to be signed using a keystore file that is generated using a Java tool. Here's the syntax to generate the keystore file:
+
+```
+keytool -genkey -v -keystore <keystoreName>.keystore -alias <Keystore AliasName> -keyalg <Key algorithm> -keysize <Key size> -validity <Key Validity in Days>
+```
+
+And an example:
+```
+keytool -genkey -v -keystore myapp.keystore -alias myappmobileapps -keyalg RSA -keysize 2048 -validity 10000
+
+keystore password? : xxxxxxx
+What is your first and last name? :  xxxxxx
+What is the name of your organizational unit? :  xxxxxx
+What is the name of your organization? :  xxxxxxx
+What is the name of your City or Locality? :  xxxxxxx
+What is the name of your State or Province? :  xxxxx        
+What is the two-letter country code for this unit? :  xx
+```
+
+Once you have generated the keystore file, you can sign your app using the `jarsigner` tool:
+```
+jarsigner -verbose -sigalg SHA1withRSA -digestalg SHA1 -keystore <keystorename <Unsigned APK file> <Keystore Alias name>    
+```
+And as an example:
+```
+$ jarsigner -verbose -sigalg SHA1withRSA -digestalg SHA1 -keystore myapp.keystore Example-release-unsigned.apk xxxxxmyapp
+```
 
 ### Build your Android App with the PhoneGap CLI
 
