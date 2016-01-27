@@ -42,19 +42,17 @@ Here's a snippet from the PhoneGap Developer App's config.xml:
 ## iOS
 Packaging for iOS is by far the most complicated and error prone process. The most common errors are provisioning and certificate errors occur when you try to build your app. If you find yourself running into these errors, you are in good company! Luckily, these errors are actually not too hard to solve once you get a hang of the process. To note, you must have a mac and XCode to package for iOS. 
 
-### Set up your certificates and provisioning profile
-There are a lot of ways to setup the certificates and provisioning profiles depending on your use case. However, certificates comes in two flavours: development and distribution. 
+### Setup your certificates and provisioning profile
+To setup your certificates, you should know that there are two types: development and distribution. The differences as explained by the [Apple documentation](https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/MaintainingCertificates/MaintainingCertificates.html):
 
-The difference between a development certificate and distribution certificate:
 "A development certificate identifies you, as a team member, in a development provisioning profile that allows apps signed by you to launch on devices. 
 
 A distribution certificate identifies your team or organization in a distribution provisioning profile and allows you to submit your app to the store. Only a team agent or an admin can create a distribution certificate."
 
-[Source](https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/MaintainingCertificates/MaintainingCertificates.html)
-
 To set up your certificate, you will create a signing identity through Xcode and then make sure it shows up in the Member Center and in your Keychain Access. For app submission, you must create a **distribution certificate** and sign the app with it. To note, to create a distribution certificate, you must be a team agent in the Member Center. 
 
 ### To create a signing identity:
+From the [Apple documentation](https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/MaintainingCertificates/MaintainingCertificates.html):
 
 1. In the Xcode Preferences window, click Accounts.
 2. Select the team you want to use, and click View Details.
@@ -70,7 +68,8 @@ Next, you should make sure the certificates are valid in the Member Center and i
 
 ![Keychain access](https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/ios_verify_keychain_expand.png)
 
-**Important debugging tip:** If your certificate is getting rejected when you are building your app, check your Keychain access and make sure you can expand the triangle on your certificate. Also make sure it has the green checkmark. If there isn't a green checkmark if you aren't able to expand the triangle, your certificates are invalid and will need to be installed!
+**Important debugging tip:** If your certificate is getting rejected when you are building your app, check your Keychain access and make sure you can expand the triangle on your certificate. Also make sure it has the green checkmark. If there isn't a green checkmark or if you aren't able to expand the triangle, your certificates are invalid and will need to be re-installed! You can do this by re-downloading the certificate from the Member Center and double clicking the .p12 file. Further certificate troubleshooting can be found [here](https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/Troubleshooting/Troubleshooting.html).
+
 
 Main doc for provisioning: https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/MaintainingProfiles/MaintainingProfiles.html
 
