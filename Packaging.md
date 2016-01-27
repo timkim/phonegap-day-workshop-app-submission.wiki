@@ -4,8 +4,10 @@ In order to submit your app, you will need to package your app in a very specifi
 ## Table of Contents
 1. [Setting up your config.xml](#understanding-configxml)
 1. [iOS](#ios)
-  1. [Registering your App ID in Member Center]()
-  1. [Setting up your certificates and provisioning profile](#setting-up-your-certificates-and-provisioning-profile)
+  1. [Registering your App ID in Member Center](#registering-your-app-id-in-member-center)
+  1. [Setting up your certificates and provisioning profile](#setup-your-certificates-and-provisioning-profile)
+    1. [Creating a signing identity](#to-create-a-signing-identity)
+    1. [Creating your store provisioning profile](#creating-your-store-provisioning-profile)
   1. [Using the PhoneGap CLI to package your app](#build-your-ios-app-with-the-phonegap-cli)
   1. [Using XCode to package your app](#build-your-ios-app-with-xcode)
   1. [Troubleshooting](#troubleshoot-ios)
