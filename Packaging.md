@@ -54,9 +54,9 @@ A distribution certificate identifies your team or organization in a distributio
 
 [Source](https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/MaintainingCertificates/MaintainingCertificates.html)
 
-To set up your certificate, it is a two step process where you create a signing identity through Xcode and then setting up the certificate on Member Center (developer.apple.com). For app submission, you must create a **distribution certificate** and sign the app with it. To note, to create a distribution certificate, you must be a team agent in the Member Center. 
+To set up your certificate, you will create a signing identity through Xcode and then make sure it shows up in the Member Center and in your Keychain Access. For app submission, you must create a **distribution certificate** and sign the app with it. To note, to create a distribution certificate, you must be a team agent in the Member Center. 
 
-To create a signing identity:
+### To create a signing identity:
 
 1. In the Xcode Preferences window, click Accounts.
 2. Select the team you want to use, and click View Details.
@@ -65,6 +65,14 @@ To create a signing identity:
 
 3. In the dialog that appears, click the Create button in the row of the type of certificate you want to create.
 ![Select certificate type](https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/ios_create_certificate_type.png)
+
+Next, you should make sure the certificates are valid in the Member Center and in your Keychain access. If all is successful, it should show up in both locations. 
+
+![Member center certificate](https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/ios_verify_certificate_member_center.png)
+
+![Keychain access](https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/ios_verify_keychain_expand.png)
+
+**Important debugging tip:** If your certificate is getting rejected when you are building your app, check your Keychain access and make sure you can expand the triangle on your certificate. Also make sure it has the green checkmark. If there isn't a green checkmark if you aren't able to expand the triangle, your certificates are invalid and will need to be installed!
 
 Main doc for provisioning: https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/MaintainingProfiles/MaintainingProfiles.html
 
