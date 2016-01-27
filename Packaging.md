@@ -41,6 +41,8 @@ Here's a snippet from the PhoneGap Developer App's config.xml:
 
 `<author>`: Authors of the app. 
 
+[To further customise your `config.xml` file, read this doc for the complete list of values and attributes.](http://cordova.apache.org/docs/en/latest/config_ref/index.html)
+
 ## iOS
 Packaging for iOS is by far the most complicated and error prone process. The most common errors are provisioning and certificate errors occur when you try to build your app. If you find yourself running into these errors, you are in good company! Luckily, these errors are actually not too hard to solve once you get a hang of the process. To note, you must have a mac and XCode to package for iOS. 
 
@@ -218,7 +220,6 @@ Using the `--buildConfig` flag, you can setup a json file to automatically sign 
 ```
 
 ## Windows
-
 ### Build your Windows App with the PhoneGap CLI
 To build your Windows App, run:
 ```
