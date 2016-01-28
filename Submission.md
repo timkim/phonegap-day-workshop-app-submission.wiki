@@ -6,6 +6,7 @@
   1. [Sending your ipa to the Apple Store](#sending-your-ipa-to-the-apple-store)
   1. [What to expect after submitting](#what-to-expect-after-submitting)
 1. [Android](#submitting-for-android)
+  1. [What to expect after submitting](#what-to-expect-after-submitting-1)
 1. [Windows](#submitting-for-windows)
 
 ## Submitting for iOS
