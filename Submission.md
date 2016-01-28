@@ -74,6 +74,7 @@ This will create a new record for app submission. On this screen you'll be able 
 1. Include review information where you supply your own email, name, address and some instructions to the reviewer on how to test your app
 1. Set how you want to release this app version (manually vs automatically release on successful review vs release on a date)
 1. Select which uploaded build for this version 
+1. Submit for review
 
 To send the built ipa to iTunes connect, you can use Xcode Organizer to send an archived project to iTunes Connect:
 ![organizer](https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/ios_xcode_organizer.png)
@@ -87,7 +88,6 @@ After you upload your application, it'll go through a lengthy verification proce
 The iOS review process definitely takes the longest out of the three platforms. For the PhoneGap Developer App, the review process is about a week. If you filled out the review information section, Apple will email you about the review progress. It usually takes a couple of days to move to the in-review process and another few to clear. If there are any problems, Apple will email you for further clarification and you may have to make changes to re-submit your app. 
 
 [Here's a helpful list of the most common errors that pop up during the review process.](https://developer.apple.com/app-store/review/rejections/)
-
 
 ## Submitting for Android
 
