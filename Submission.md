@@ -8,6 +8,8 @@
 ## Submitting for iOS
 After you have finished packaging your app for iOS, it is now time to upload your ipa file. If you haven't uploaded your app before, you will need to create a new record for the app. 
 
+### Creating the iTunes application Record
+
 Login to https://itunesconnect.apple.com/ and under `My Apps`, click the '+` to create a new app. Fill out all the information and it should create a new record. 
 
 Next, you'll need to configure your page that gets listed on the App Store. In short, you'll need:
@@ -22,8 +24,42 @@ However, packaged with the App using your config.xml settings, you'll need:
 1. Splash screen 
 1. Notification icons
 
+Here's a sample from the PhoneGap Developer App:
+```
+<platform name="ios">
+        <icon height="76" src="resources/icon/ios/icon-76.png" width="76" />
+        <icon height="152" src="resources/icon/ios/icon-76@2x.png" width="152" />
+        <icon height="72" src="resources/icon/ios/icon-72.png" width="72" />
+        <icon height="144" src="resources/icon/ios/icon-72@2x.png" width="144" />
+        <icon height="60" src="resources/icon/ios/icon-60.png" width="60" />
+        <icon height="120" src="resources/icon/ios/icon-60@2x.png" width="120" />
+        <icon height="180" src="resources/icon/ios/icon-60@3x.png" width="180" />
+        <icon height="50" src="resources/icon/ios/icon-50.png" width="50" />
+        <icon height="100" src="resources/icon/ios/icon-50@2x.png" width="100" />
+        <icon height="40" src="resources/icon/ios/icon-40.png" width="40" />
+        <icon height="80" src="resources/icon/ios/icon-40@2x.png" width="80" />
+        <icon height="57" src="resources/icon/ios/icon.png" width="57" />
+        <icon height="114" src="resources/icon/ios/icon@2x.png" width="114" />
+        <icon height="29" src="resources/icon/ios/icon-small.png" width="29" />
+        <icon height="58" src="resources/icon/ios/icon-small@2x.png" width="58" />
+        <splash height="480" src="resources/splash/ios/Default~iphone.png" width="320" />
+        <splash height="960" src="resources/splash/ios/Default@2x~iphone.png" width="640" />
+        <splash height="1024" src="resources/splash/ios/Default-Portrait~ipad.png" width="768" />
+        <splash height="2048" src="resources/splash/ios/Default-Portrait@2x~ipad.png" width="1536" />
+        <splash height="768" src="resources/splash/ios/Default-Landscape~ipad.png" width="1024" />
+        <splash height="1536" src="resources/splash/ios/Default-Landscape@2x~ipad.png" width="2048" />
+        <splash height="1136" src="resources/splash/ios/Default-568h@2x~iphone.png" width="640" />
+        <splash height="1334" src="resources/splash/ios/Default-667h.png" width="750" />
+        <splash height="2208" src="resources/splash/ios/Default-736h.png" width="1242" />
+        <splash height="1242" src="resources/splash/ios/Default-Landscape-736h.png" width="2208" />
+    </platform>
+```
+
 The whole process is better detailed in this guide: [Apple app store customization page](https://developer.apple.com/library/ios/documentation/LanguagesUtilities/Conceptual/iTunesConnect_Guide/Chapters/FirstSteps.html)
 
+### Sending your ipa to the Apple Store
+There are a couple of different ways to send your package to the Apple Store. After you create a record in iTunes Connect, go to your app and click the `+ Version or Platform`:
+!(Click the version or platform)[https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/ios_create_version.png]
 
 ## Submitting for Android
 
