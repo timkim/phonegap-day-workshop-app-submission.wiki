@@ -112,6 +112,8 @@ You can modify your app's details by going to the `Store Listing` tab. On that t
 1. Add contact details: website, email and phone
 1. Include a privacy policy
 
+To note: The launch icons, splash screens and notification icons should have been included in your packaged app. 
+
 ### What to expect after submitting
 There is no review process for Android other than doing your own Alpha/Beta roll out. Once you publish to production, the apk that you uploaded will begin appearing in the store a few hours after publishing. So make sure you test your app because there will be no reviewer to catch any errors!
 
