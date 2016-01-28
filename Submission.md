@@ -134,6 +134,8 @@ For each submission, you can modify:
 1. The description of the app
 1. Notes for certification (instructions for the app reviewer)
 
+To note: The launch icons, splash screens and notification icons should have been included in your packaged app. 
+
 [A complete list of options you can enable for your app can be found here](https://msdn.microsoft.com/library/windows/apps/hh694062.aspx)
 
 After you have submitted your app, a review process will take place. The Windows Phone Store reviewers are fairly quick and for the PhoneGap Developer App, the process takes about three days. However, they don't email you so you have to login to check on the status of the submission. 
