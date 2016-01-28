@@ -2,8 +2,9 @@
 
 ## Table of Contents
 1. [iOS]()
-  1. [Creating the iTunes application record]()
-  1. [Sending your ipa to the Apple Store]()
+  1. [Creating the iTunes application record](#creating-the-itunes-application-record)
+  1. [Sending your ipa to the Apple Store](#sending-your-ipa-to-the-apple-store)
+  1. [What to expect after submitting](#what-to-expect-after-submitting)
 1. [Android]()
 1. [Windows]()
 
