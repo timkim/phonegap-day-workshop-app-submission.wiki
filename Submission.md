@@ -62,6 +62,7 @@ There are a couple of different ways to send your package to the Apple Store. Af
 ![Click the version or platform](https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/ios_create_version.png)
 
 This will create a new record for app submission. On this screen you'll be able to:
+
 1. Version update information - create a short blurb on what's new 
 1. Modify in app screen shots/videos
 1. Modify the app description
@@ -72,6 +73,12 @@ This will create a new record for app submission. On this screen you'll be able 
 1. Set how you want to release this app version (manually vs automatically release on successful review vs release on a date)
 1. Select which uploaded build for this version 
 
+To send the built ipa to iTunes connect, you can use Xcode Organizer to send an archived project to iTunes Connect:
+![organizer](https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/ios_xcode_organizer.png)
+
+Or use Application Loader to upload your ipa file:
+![application loader](https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/ios_xcode_application_loader.png)
+ 
 ## Submitting for Android
 
 ## Submitting for Windows
