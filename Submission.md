@@ -1,12 +1,12 @@
 ## Submitting your App
 
 ## Table of Contents
-1. [iOS]()
+1. [iOS](#submitting-for-ios)
   1. [Creating the iTunes application record](#creating-the-itunes-application-record)
   1. [Sending your ipa to the Apple Store](#sending-your-ipa-to-the-apple-store)
   1. [What to expect after submitting](#what-to-expect-after-submitting)
-1. [Android]()
-1. [Windows]()
+1. [Android](#submitting-for-android)
+1. [Windows](#submitting-for-windows)
 
 ## Submitting for iOS
 After you have finished packaging your app for iOS, it is now time to upload your ipa file. If you haven't uploaded your app before, you will need to create a new record for the app. 
@@ -91,5 +91,27 @@ The iOS review process definitely takes the longest out of the three platforms. 
 [Here's a helpful list of the most common errors that pop up during the review process.](https://developer.apple.com/app-store/review/rejections/)
 
 ## Submitting for Android
+After you have created your apk file, you'll need to upload it to the Google Play Store. Login to [https://play.google.com](https://play.google.com). If you haven't uploaded the created the app listing before, select the `+Add new Application` button. Otherwise, select your already uploaded app and select the `APK` and then `Upload new APK to Production`. Once you upload to the Google Play Store, it will verify the apk (check the app id, icons, etc). Then you can roll out to do an Alpha, Beta, or just straight to production. 
+
+You can modify your app's details by going to the `Store Listing` tab. On that tab, you'll be able to include:
+
+1. Title of the app 
+1. Add a short description
+1. Add a full description 
+1. Upload screenshots for the phone and tablet resolutions (minimum two per resolution and max of eight)
+1. Hi-Res icon
+1. Feature graphic (needed if you want to have a graphic if you get featured)
+1. Promo graphic (for use with older Android devices < 4.0)
+1. TV banner
+1. Promo video
+1. Change application type
+1. Change application category
+1. Set the Content rating
+1. Set the New Content rating (have to complete a questionnaire)
+1. Add contact details: website, email and phone
+1. Include a privacy policy
+
+### What to expect after submitting
+There is no review process for Android other than doing your own Alpha/Beta roll out. Once you publish to production, the apk that you uploaded will begin appearing in the store a few hours after publishing. So make sure you test your app because there will be no reviewer to catch any errors!
 
 ## Submitting for Windows
