@@ -59,7 +59,7 @@ The whole process is better detailed in this guide: [Apple app store customizati
 
 ### Sending your ipa to the Apple Store
 There are a couple of different ways to send your package to the Apple Store. After you create a record in iTunes Connect, go to your app and click the `+ Version or Platform`:
-!(Click the version or platform)[https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/ios_create_version.png]
+![Click the version or platform](https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/ios_create_version.png)
 
 ## Submitting for Android
 
