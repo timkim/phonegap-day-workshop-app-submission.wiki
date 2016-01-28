@@ -2,13 +2,15 @@
 
 ## Table of Contents
 1. [iOS]()
+  1. [Creating the iTunes application record]()
+  1. [Sending your ipa to the Apple Store]()
 1. [Android]()
 1. [Windows]()
 
 ## Submitting for iOS
 After you have finished packaging your app for iOS, it is now time to upload your ipa file. If you haven't uploaded your app before, you will need to create a new record for the app. 
 
-### Creating the iTunes application Record
+### Creating the iTunes application record
 
 Login to https://itunesconnect.apple.com/ and under `My Apps`, click the '+` to create a new app. Fill out all the information and it should create a new record. 
 
@@ -78,7 +80,15 @@ To send the built ipa to iTunes connect, you can use Xcode Organizer to send an 
 
 Or use Application Loader to upload your ipa file:
 ![application loader](https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/ios_xcode_application_loader.png)
- 
+
+After you upload your application, it'll go through a lengthy verification process which can take up to twenty minutes. During this process, it checks if there are conflicts with the app id, missing assets, or any other errors. Usually by the time you get to this step, the changes needed to fix the problem are easy to manage. 
+
+### What to expect after submitting
+The iOS review process definitely takes the longest out of the three platforms. For the PhoneGap Developer App, the review process is about a week. If you filled out the review information section, Apple will email you about the review progress. It usually takes a couple of days to move to the in-review process and another few to clear. If there are any problems, Apple will email you for further clarification and you may have to make changes to re-submit your app. 
+
+[Here's a helpful list of the most common errors that pop up during the review process.](https://developer.apple.com/app-store/review/rejections/)
+
+
 ## Submitting for Android
 
 ## Submitting for Windows
