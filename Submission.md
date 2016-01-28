@@ -118,3 +118,22 @@ To note: The launch icons, splash screens and notification icons should have bee
 There is no review process for Android other than doing your own Alpha/Beta roll out. Once you publish to production, the apk that you uploaded will begin appearing in the store a few hours after publishing. So make sure you test your app because there will be no reviewer to catch any errors!
 
 ## Submitting for Windows
+Once you have your xap all packaged up, login to the [Windows Dev Store](https://dev.windows.com). If you haven't submitted your app to the Windows Dev Store, head to the Dashboard and click on the 'Create a new app' link. This will create the record for your app and as well as check the name availability. Otherwise, you can create a new Submission and then be guided through a wizard to update your app. 
+
+To have a listing in the Windows Phone Store, you'll need to have:
+
+1. Icons for the Windows Phone Store
+1. Screenshots of the app for the Windows Phone Store (minimum one screenshot in the highest resolution supported by your app and up to eight screenshots per resolution).
+1. Optional promotional images (but recommended)
+
+For each submission, you can modify:
+
+1. The pricing and availability (how much and which locals can download the app)
+1. App properties (what genre of app and rating for age, etc)
+1. The uploaded xap package
+1. The description of the app
+1. Notes for certification (instructions for the app reviewer)
+
+[A complete list of options you can enable for your app can be found here](https://msdn.microsoft.com/library/windows/apps/hh694062.aspx)
+
+After you have submitted your app, a review process will take place. The Windows Phone Store reviewers are fairly quick and for the PhoneGap Developer App, the process takes about three days. However, they don't email you so you have to login to check on the status of the submission. 
