@@ -118,7 +118,7 @@ To note: The launch icons, splash screens and notification icons should have bee
 There is no review process for Android other than doing your own Alpha/Beta roll out. Once you publish to production, the apk that you uploaded will begin appearing in the store a few hours after publishing. So make sure you test your app because there will be no reviewer to catch any errors!
 
 ## Submitting for Windows
-Once you have your xap all packaged up, login to the [Windows Dev Store](https://dev.windows.com). If you haven't submitted your app to the Windows Dev Store, head to the Dashboard and click on the 'Create a new app' link. This will create the record for your app and as well as check the name availability. Otherwise, you can create a new Submission and then be guided through a wizard to update your app. 
+Once you have your xap all packaged up, login to the [Windows Dev Center](https://developer.microsoft.com/dashboard/). If you haven't submitted your app to the Windows Dev Center, head to the Dashboard and click on the 'Create a new app' link. This will create the record for your app and as well as check the name availability. Otherwise, you can create a new Submission and then be guided through a wizard to update your app. 
 
 To have a listing in the Windows Phone Store, you'll need to have:
 
