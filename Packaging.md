@@ -125,11 +125,11 @@ Here's what it should look like:
 {
      "ios": {
          "debug": {
-             "codeSignIdentitiy": "iPhone Developer",
+             "codeSignIdentity": "iPhone Developer",
              "provisioningProfile": "xxxxx-xxxxx-xxxxx-xxxxx"
          },
          "release": {
-             "codeSignIdentitiy": "iPhone Distribution",
+             "codeSignIdentity": "iPhone Distribution",
              "provisioningProfile": "xxxxx-xxxxx-xxxxx-xxxxx"
          }
      }
