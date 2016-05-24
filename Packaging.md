@@ -13,6 +13,7 @@ In order to submit your app, you will need to package your app in a very specifi
 1. [Android](#android)
   1. [Signing your app](#sign-your-android-app)
   1. [Using the PhoneGap CLI to package your app](#build-your-android-app-with-the-phonegap-cli)
+  1. [Keep your keystore safe](#keep-your-keystore-safe)
 1. [Windows](#windows)
   1. [Using the PhoneGap CLI to package your app](#build-your-windows-app-with-the-phonegap-cli)
   1. [Using Visual Studio to package your app](#build-your-windows-app-with-visual-studio)
