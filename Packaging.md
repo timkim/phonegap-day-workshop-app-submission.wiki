@@ -9,7 +9,7 @@ In order to submit your app, you will need to package your app in a very specifi
     1. [Creating a signing identity](#to-create-a-signing-identity)
     1. [Creating your store provisioning profile](#creating-your-store-provisioning-profile)
   1. [Using the PhoneGap CLI to package your app](#build-your-ios-app-with-the-phonegap-cli)
-  1. [Using XCode to package your app](#build-your-ios-app-with-xcode)
+  1. [Using Xcode to package your app](#build-your-ios-app-with-xcode)
 1. [Android](#android)
   1. [Signing your app](#sign-your-android-app)
   1. [Using the PhoneGap CLI to package your app](#build-your-android-app-with-the-phonegap-cli)
