@@ -92,7 +92,7 @@ The iOS review process definitely takes the longest out of the three platforms. 
 [Here's a helpful list of the most common errors that pop up during the review process.](https://developer.apple.com/app-store/review/rejections/)
 
 ## Submitting for Android
-After you have created your apk file, you'll need to upload it to the Google Play Store. Login to [https://play.google.com](https://play.google.com). If you haven't uploaded the created the app listing before, select the `+Add new Application` button. Otherwise, select your already uploaded app and select the `APK` and then `Upload new APK to Production`. Once you upload to the Google Play Store, it will verify the apk (check the app id, icons, etc). Then you can roll out to do an Alpha, Beta, or just straight to production. 
+After you have created your apk file, you'll need to upload it to the Google Play Store. Login to [https://play.google.com/apps/publish](https://play.google.com/apps/publish). If you haven't uploaded the created the app listing before, select the `+Add new Application` button. Otherwise, select your already uploaded app and select the `APK` and then `Upload new APK to Production`. Once you upload to the Google Play Store, it will verify the apk (check the app id, icons, etc). Then you can roll out to do an Alpha, Beta, or just straight to production. 
 
 You can modify your app's details by going to the `Store Listing` tab. On that tab, you'll be able to include:
 
