@@ -8,7 +8,7 @@ In order to submit your app, you will need to package your app in a very specifi
   1. [Setting up your certificates and provisioning profile](#setup-your-certificates-and-provisioning-profile)
     1. [Creating a signing identity](#to-create-a-signing-identity)
     1. [Creating your store provisioning profile](#creating-your-store-provisioning-profile)
-    1. [Creating your certificate from a non-macOS machine](#creating-your-certificate-from-a-non-macos-machine)
+    1. [Creating your certificate signing request from a non-macOS machine](#creating-your-certificate-signing-request-from-a-non-macos-machine)
   1. [Using the PhoneGap CLI to package your app](#build-your-ios-app-with-the-phonegap-cli)
   1. [Using Xcode to package your app](#build-your-ios-app-with-xcode)
 1. [Android](#android)
@@ -115,9 +115,13 @@ To download it from Xcode:
 ![download provisioning profile](https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/ios_save_provisioning_profile.png)
 1. In the dialog that appears, click the "Download all” button in the lower-left corner under the Provisioning Profiles table. Xcode updates the list of profiles in the Provisioning Profiles table.
 
-### Creating your certificate from a non-macOS machine
+### Creating your certificate signing request from a non-macOS machine
 
 You can create a [Certificate Signing Request](https://en.wikipedia.org/wiki/Certificate_signing_request) using [OpenSSL](http://www.openssl.org/). There is a blog post outlining this at [https://www.iandevlin.com/blog/2012/11/phonegap/building-an-ios-signing-key-for-phonegap-in-windows](https://www.iandevlin.com/blog/2012/11/phonegap/building-an-ios-signing-key-for-phonegap-in-windows).
+
+Using the steps above in the blog post, you would generate a private key, and using that private key, you will create a Certificate Signing Request (.csr) file, which you will upload to the [iOS Developer Portal](https://developer.apple.com/account) when you [create a certificate](https://developer.apple.com/account/ios/certificate/). This process will at the end allow you to download your  certificate (.cer). Using additional steps in the blog post, you would convert the .cer to a .pem file, then along with your private key, you will generate a .p12 file.
+
+Using this .p12 file (your certificate and private key) and [your provisioning profile](https://developer.apple.com/account/ios/profile/) associated with your certificate, you can upload these to a build service such as [Adobe PhoneGap Build](https://build.phonegap.com).
 
 ### Build your iOS app with the PhoneGap CLI
 This is the command you will use to build the signed app for store submission:
