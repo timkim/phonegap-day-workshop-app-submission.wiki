@@ -221,7 +221,7 @@ Using the `--buildConfig` flag, you can setup a json file to automatically sign 
 ```
 ### Keep your keystore safe
 
-You need to keep your keystore in a safe place. If you lose it, you can't update your app, thus you will lose all those users that already installed your app. As a result, you will have to create and publish a new app, and can't use the current one, if you lose your keystore.
+You need to keep your keystore in a safe place. If you lose it, you can't update your app, thus you will lose all those users that have already installed your app. As a result, you will have to publish a new app, and can't use the current one, if you lose your keystore.
 
 ## Windows
 ### Build your Windows App with the PhoneGap CLI
