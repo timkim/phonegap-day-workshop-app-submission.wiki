@@ -120,7 +120,7 @@ To download it from Xcode:
 
 Provisioning profiles contain all the certificates linked to the provisioning profile. For Developer provisioning profiles, this will contain all the Developer certs, but for Production/Ad-hoc provisioning profiles, it will only contain the one. 
 
-Even if you delete a certificate in your `Keychain Access', it may re-appear since it is contained in a provisioning profile (that may have expired), so clear out unused provisioning profiles!
+Even if you delete a certificate in your `Keychain Access`, it may re-appear since it is contained in a provisioning profile (that may have expired), so clear out unused provisioning profiles!
 
 ### Creating your certificate signing request from a non-macOS machine
 
