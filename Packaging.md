@@ -115,6 +115,12 @@ To download it from Xcode:
 ![download provisioning profile](https://github.com/timkim/phonegap-day-workshop-app-submission/blob/master/images/ios_save_provisioning_profile.png)
 1. In the dialog that appears, click the "Download all” button in the lower-left corner under the Provisioning Profiles table. Xcode updates the list of profiles in the Provisioning Profiles table.
 
+#### Did you know this about provisioning profiles?
+
+Provisioning profiles contain all the certificates linked to the provisioning profile. For Developer provisioning profiles, this will contain all the Developer certs, but for Production/Ad-hoc provisioning profiles, it will only contain the one. 
+
+Even if you delete a certificate in your `Keychain Access', it may re-appear since it is contained in a provisioning profile (that may have expired), so clear out unused provisioning profiles!
+
 ### Creating your certificate signing request from a non-macOS machine
 
 You can create a [Certificate Signing Request](https://en.wikipedia.org/wiki/Certificate_signing_request) using [OpenSSL](http://www.openssl.org/). There is a blog post outlining this at [https://www.iandevlin.com/blog/2012/11/phonegap/building-an-ios-signing-key-for-phonegap-in-windows](https://www.iandevlin.com/blog/2012/11/phonegap/building-an-ios-signing-key-for-phonegap-in-windows).
